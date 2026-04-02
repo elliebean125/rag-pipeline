@@ -1,0 +1,14 @@
+nano .gitignore
+```
+Add common things to ignore:
+```
+__pycache__/
+*.py[cod]
+*.env
+*.log
+.DS_Store
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
