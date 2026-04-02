@@ -12,3 +12,11 @@ venv/
 *.egg-info/
 dist/
 build/
+
+qdrant_storage/
+data/*.zip
+data/*.sqlite
+data/cve-list.zip
+qdrant_storage/
+data/cve-list.zip
+qdrant_storage/
